@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard - Student Attendance System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Attendance Dashboard</h1>
+
+        <h2>Welcome Admin</h2>
+
+
+        <a href="/add_student">
+            <button>Add Student</button>
+        </a>
+
+
+        <a href="/view_students">
+            <button>View Students</button>
+        </a>
+
+
+        <a href="/mark_attendance">
+            <button>Mark Attendance</button>
+        </a>
+
+
+        <a href="/attendance_report">
+            <button>Attendance Report</button>
+        </a>
+
+
+        <a href="/logout">
+            <button>Logout</button>
+        </a>
+
+
+    </div>
+
+</body>
+
+</html>
