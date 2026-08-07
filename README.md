@@ -62,11 +62,9 @@ git clone https://github.com/batchugowtham/Student-Attendance-System.git
 cd Student-Attendance-System
 ```
 
-3. Install Flask
+3.Install dependencies
 
-```bash
-pip install flask
-```
+pip install -r requirements.txt
 
 4. Run the application
 
