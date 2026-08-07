@@ -85,4 +85,4 @@ http://127.0.0.1:5000
 ## Author
 
 Gowtham  
-Computer Science Engineering with IOT Student
+CSE-IoT Student
