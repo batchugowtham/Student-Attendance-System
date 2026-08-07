@@ -16,7 +16,7 @@ A web-based Student Attendance Management System developed using Flask and SQLit
 
 ## 🚀 Live Demo
 
-[Student Attendance System](https://student-attendance-system-atr7.onrender.com)
+https://student-attendance-system-atr7.onrender.com
 
 ## Technologies Used
 
